@@ -12,6 +12,17 @@
     
     <style>
         /* --- DARK MODE SLICK PALETTE & STYLES --- */
+.sync-buttons-container {
+    display: flex; 
+    gap: 10px; 
+    flex-wrap: wrap; 
+    justify-content: center;
+    margin-top: 10px;
+}
+.sync-buttons-container button {
+    flex: 1 1 45%; /* Makes buttons take up half the width on phones */
+    min-width: 120px; /* Prevents them from getting too squished */
+}
         :root {
             --glass-bg: rgba(30, 41, 59, 0.65);
             --glass-border: rgba(255, 255, 255, 0.08);
@@ -184,7 +195,7 @@
                 <span>☁️ <span id="i18n-cloud-title">Google Drive Sync</span></span>
                 <span class="cloud-status" id="drive-status">Disconnected</span>
             </div>
-            <div style="display: flex; gap: 10px;">
+            <div class="sync-buttons-container">
                 <button id="authorize_button" class="btn-cloud" onclick="handleAuthClick()">Sign In</button>
                 <button id="signout_button" class="btn-cloud" style="display: none;" onclick="handleSignoutClick()">Sign Out</button>
                 <button id="save_drive_button" class="btn-secondary" style="display: none;" onclick="saveToDrive()">⬆️ Backup</button>
